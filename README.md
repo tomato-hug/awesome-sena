@@ -6,6 +6,8 @@ A curated collection of community skins, styles, and resources for [Sena Prompt 
 
 ## 🎨 Official Skins
 
+![Sena five skins v2.2.0](skins-v220.png)
+
 | Skin | Style | Preview |
 |---|---|---|
 | 星奈 Sena | Classic white fox, the original | Built-in |
